@@ -1,6 +1,6 @@
 const CATALOG_SETTINGS = {
   "promotion": {
-    "active": true,
-    "price": 45
+    "active": false,
+    "price": 0
   }
 };
